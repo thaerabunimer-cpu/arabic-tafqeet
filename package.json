@@ -1,0 +1,31 @@
+{
+  "name": "arabic-tafqeet",
+  "version": "1.0.0",
+  "description": "Write amounts in Arabic words (tafqeet) for 18 Arab currencies and USD, with correct number-noun agreement. No dependencies.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "arabic",
+    "tafqeet",
+    "number-to-words",
+    "تفقيط",
+    "invoice",
+    "currency"
+  ],
+  "homepage": "https://adawati360.com/tafqeet/",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thaerabunimer-cpu/arabic-tafqeet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thaerabunimer-cpu/arabic-tafqeet/issues"
+  }
+}
